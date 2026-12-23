@@ -1,0 +1,3 @@
+[submodule "vendor/musicdl"]
+	path = vendor/musicdl
+	url = https://github.com/CharlesPikachu/musicdl.git

@@ -13,6 +13,10 @@
 
 已运行过的目录迁移后，请按使用说明清理自动生成的环境，再启动。macOS 如缺少执行权限，可对启动文件执行 chmod +x。
 
+## 上游源码
+
+上游 Musicdl 2.14.2 以 Git 子模块形式引用，路径为 `vendor/musicdl`。克隆后运行 `git submodule update --init --recursive` 获取源码。子模块固定到具体提交，源码由上游仓库提供。启动器仍从 PyPI 安装已发布版本。
+
 ## 从源码打包
 
 需要 Python 3。运行 `python3 build.py`，脚本从 PyPI 获取固定版本 uv 工具并核对清单中的 SHA-256。输出位于 `dist/`。Windows 可使用 `py build.py`。
