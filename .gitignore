@@ -1,0 +1,6 @@
+dist/
+.venv/
+.python/
+.cache/
+__pycache__/
+musicdl_outputs/

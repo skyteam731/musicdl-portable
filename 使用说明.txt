@@ -1,0 +1,17 @@
+Musicdl 2.14.2 便携启动目录
+
+将整个 Musicdl-Portable 文件夹复制到目标电脑。
+macOS 双击“启动 macOS.command”。
+Windows 64 位 x86 双击 Start-Windows.bat。
+
+首次运行需要联网，从官方 Python 分发源及 PyPI 下载 Python 3.12 和依赖。
+后续启动使用本目录内的 .venv、.python 和 .cache。
+下载文件默认保存在本目录下的 musicdl_outputs。
+搜索结果出现后，用方向键移动，空格选择，Enter 确认。
+
+macOS 支持 Apple Silicon 和 Intel。Windows 目前仅提供 x64 启动工具。
+部分音源可能需要额外安装 FFmpeg 等官方文档列出的工具。
+仅使用有权下载的内容，遵守平台条款。
+
+如把已经运行过的目录搬到其他位置，请先删除其中自动生成的 .venv、.python、.cache，再启动以重新创建环境。
+macOS 如提示没有执行权限，可在终端运行 chmod +x 后拖入 .command 文件路径，再按回车。
